@@ -13,9 +13,9 @@ Pedagogical notes
 -------------------------------------------------------------------------------
 
 1.  [Chord theory](https://rreece.github.io/docs/chord-theory.pdf) (2026)
-1.  [*Finance Notes*](https://rreece.github.io/finance-notes/) (2024-2026)
-1.  [*Deep Learning 101*](https://github.com/rreece/deep-learning-101) (2024-2026)
-1.  [*Outline of Philosophy*](https://rreece.github.io/outline-of-philosophy/) (2013-2026)
+1.  [*Finance Notes*](https://rreece.github.io/finance-notes/) (2024-2027)
+1.  [*Deep Learning 101*](https://github.com/rreece/deep-learning-101) (2024-2027)
+1.  [*Outline of Philosophy*](https://rreece.github.io/outline-of-philosophy/) (2013-2027)
 1.  [Derivation of the Cram&eacute;r-Rao bound](pdf/2009.Reece.Derivation-of-the-Cramer-Rao-Bound.pdf) (2009)
 1.  [Quantum field theory: An introduction](pdf/2007.Reece.Quantum-Field-Theory-An-Introduction.pdf) (2007)
 1.  [Statistical mechanics notes](pdf/2006.Reece.Statistical-Mechanics-Notes.pdf) (2006)
@@ -26,15 +26,21 @@ Pedagogical notes
 Technical blogs
 -------------------------------------------------------------------------------
 
--   [Getting started with PyTorch BERT models on the Cerebras CS-2 System](https://cerebras.net/blog/getting-started-with-pytorch-bert-models-on-the-cerebras-cs-2-system/) (2022)
+1.  [Getting started with PyTorch BERT models on the Cerebras CS-2 System](https://cerebras.net/blog/getting-started-with-pytorch-bert-models-on-the-cerebras-cs-2-system/) (2022)
 
 
-Machine learning publications
+Machine learning
 -------------------------------------------------------------------------------
 
 1.  Chiley, V. *et al*. (2019). Online normalization for training neural networks. [*NeurIPS 2019*](https://papers.nips.cc/paper/2019/hash/cb3ce9b06932da6faaa7fc70d5b5d2f4-Abstract.html). [arxiv:1905.05894](https://arxiv.org/abs/1905.05894). May 15, 2019.
 
 1.  Albertsson, K. *et al*. (2018). Machine learning in high energy physics community white paper. [arxiv:1807.02876](https://arxiv.org/abs/1807.02876). July 8, 2018.
+
+
+Philosophy of science
+-------------------------------------------------------------------------------
+
+1.  [Why supersymmetry?](https://philpapers.org/rec/REEWSU) (2026)
 
 
 Ph.D. thesis
